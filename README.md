@@ -37,9 +37,6 @@ streamlit run app.py
 
 - The GC categories are demo thresholds, not real reference data.
 - This tool is for learning and does not give medical or diagnostic results.
- ## Author
-
-- Pooja Murugan, Bioinformatics and Python Developer
 
 ## Author
 
